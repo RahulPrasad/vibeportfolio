@@ -1,0 +1,98 @@
+[
+  {
+    "id": "vibeportfolio",
+    "title": "VibePortfolio",
+    "description": "A modern, production-ready portfolio template built with Next.js, TypeScript, and Tailwind CSS.",
+    "longDescription": "VibePortfolio is a comprehensive portfolio template designed for developers, designers, and creators. It features a modern design, dark mode support, MDX blog integration, and a fully responsive layout. Built with the latest web technologies including Next.js 15, TypeScript, and Tailwind CSS.",
+    "image": "/images/projects/vibeportfolio.jpg",
+    "images": [
+      "/images/projects/vibeportfolio.jpg",
+      "/images/projects/vibeportfolio-2.jpg",
+      "/images/projects/vibeportfolio-3.jpg"
+    ],
+    "technologies": ["Next.js", "TypeScript", "Tailwind CSS", "MDX", "Framer Motion"],
+    "githubUrl": "https://github.com/example/vibeportfolio",
+    "liveUrl": "https://vibeportfolio.vercel.app",
+    "featured": true,
+    "category": "Web Development",
+    "date": "2024-01-15",
+    "status": "completed"
+  },
+  {
+    "id": "ecommerce-dashboard",
+    "title": "E-commerce Dashboard",
+    "description": "A comprehensive dashboard for managing e-commerce operations with real-time analytics and inventory management.",
+    "longDescription": "This dashboard provides a complete solution for e-commerce businesses to manage their operations. Features include real-time sales analytics, inventory tracking, customer management, and order processing. Built with React, Node.js, and PostgreSQL.",
+    "image": "/images/projects/ecommerce-dashboard.jpg",
+    "images": [
+      "/images/projects/ecommerce-dashboard.jpg",
+      "/images/projects/ecommerce-dashboard-2.jpg"
+    ],
+    "technologies": ["React", "Node.js", "PostgreSQL", "Chart.js", "Express"],
+    "githubUrl": "https://github.com/example/ecommerce-dashboard",
+    "liveUrl": "https://dashboard.example.com",
+    "featured": true,
+    "category": "Web Development",
+    "date": "2023-11-20",
+    "status": "completed"
+  },
+  {
+    "id": "mobile-fitness-app",
+    "title": "FitTracker Mobile App",
+    "description": "A React Native fitness tracking app with workout planning, progress monitoring, and social features.",
+    "longDescription": "FitTracker is a comprehensive fitness application that helps users plan workouts, track progress, and connect with friends. Features include custom workout creation, exercise library, progress photos, social challenges, and integration with health platforms.",
+    "image": "/images/projects/fittracker.jpg",
+    "images": [
+      "/images/projects/fittracker.jpg",
+      "/images/projects/fittracker-2.jpg",
+      "/images/projects/fittracker-3.jpg"
+    ],
+    "technologies": ["React Native", "Firebase", "Redux", "Expo", "TypeScript"],
+    "githubUrl": "https://github.com/example/fittracker",
+    "liveUrl": "https://apps.apple.com/app/fittracker",
+    "featured": false,
+    "category": "Mobile Development",
+    "date": "2023-09-10",
+    "status": "completed"
+  },
+  {
+    "id": "ai-content-generator",
+    "title": "AI Content Generator",
+    "description": "An AI-powered tool for generating blog posts, social media content, and marketing copy using GPT models.",
+    "longDescription": "This tool leverages OpenAI's GPT models to generate high-quality content for various purposes. Users can create blog posts, social media content, product descriptions, and marketing copy with customizable tone and style. Features include content templates, SEO optimization, and bulk generation.",
+    "image": "/images/projects/ai-content-generator.jpg",
+    "technologies": ["Python", "FastAPI", "OpenAI API", "React", "PostgreSQL"],
+    "githubUrl": "https://github.com/example/ai-content-generator",
+    "featured": true,
+    "category": "AI/ML",
+    "date": "2024-02-28",
+    "status": "in-progress"
+  },
+  {
+    "id": "blockchain-voting",
+    "title": "Blockchain Voting System",
+    "description": "A secure, transparent voting system built on Ethereum blockchain with smart contracts.",
+    "longDescription": "This decentralized voting application ensures transparency and security in electoral processes. Built with Solidity smart contracts on Ethereum, it features voter authentication, real-time results, and immutable vote records. The frontend provides an intuitive interface for voters and administrators.",
+    "image": "/images/projects/blockchain-voting.jpg",
+    "technologies": ["Solidity", "Web3.js", "React", "Ethereum", "IPFS"],
+    "githubUrl": "https://github.com/example/blockchain-voting",
+    "featured": false,
+    "category": "Blockchain",
+    "date": "2023-07-15",
+    "status": "completed"
+  },
+  {
+    "id": "weather-analytics",
+    "title": "Weather Analytics Platform",
+    "description": "A data visualization platform for weather patterns and climate analysis with machine learning predictions.",
+    "longDescription": "This platform aggregates weather data from multiple sources and provides comprehensive analytics and visualizations. Features include historical weather trends, climate pattern analysis, ML-powered weather predictions, and interactive maps. Built for researchers and weather enthusiasts.",
+    "image": "/images/projects/weather-analytics.jpg",
+    "technologies": ["Python", "Django", "D3.js", "TensorFlow", "PostgreSQL"],
+    "githubUrl": "https://github.com/example/weather-analytics",
+    "liveUrl": "https://weather-analytics.example.com",
+    "featured": false,
+    "category": "Data Science",
+    "date": "2023-12-05",
+    "status": "completed"
+  }
+] 

@@ -1,0 +1,102 @@
+{
+  "site": {
+    "name": "VibePortfolio",
+    "title": "VibePortfolio - Modern Portfolio Template",
+    "description": "A modern, production-ready portfolio template built with Next.js, TypeScript, and Tailwind CSS. Perfect for developers, designers, and creators.",
+    "url": "https://vibeportfolio.vercel.app",
+    "keywords": ["portfolio", "next.js", "typescript", "tailwind css", "react", "developer", "designer"]
+  },
+  "author": {
+    "name": "Alex Developer",
+    "title": "Full-Stack Developer",
+    "bio": "I'm a passionate full-stack developer with over 5 years of experience building modern web applications. I love creating digital experiences that are both beautiful and functional.",
+    "location": "San Francisco, CA",
+    "email": "hello@vibeportfolio.com",
+    "phone": "+1 (555) 123-4567",
+    "avatar": "/images/profile.jpg"
+  },
+  "social": {
+    "github": "https://github.com",
+    "twitter": "https://twitter.com",
+    "linkedin": "https://linkedin.com",
+    "instagram": "https://instagram.com",
+    "dribbble": "https://dribbble.com",
+    "behance": "https://behance.net"
+  },
+  "colors": {
+    "primary": {
+      "50": "#eff6ff",
+      "100": "#dbeafe",
+      "500": "#3b82f6",
+      "600": "#2563eb",
+      "900": "#1e3a8a"
+    },
+    "secondary": {
+      "50": "#f8fafc",
+      "100": "#f1f5f9",
+      "500": "#64748b",
+      "600": "#475569",
+      "900": "#0f172a"
+    },
+    "accent": {
+      "50": "#fdf4ff",
+      "100": "#fae8ff",
+      "500": "#a855f7",
+      "600": "#9333ea",
+      "900": "#581c87"
+    }
+  },
+  "fonts": {
+    "heading": "Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "assets": {
+    "logo": "/images/logo.png",
+    "favicon": "/favicon.ico",
+    "ogImage": "/images/og-image.png",
+    "appleTouchIcon": "/apple-touch-icon.png"
+  },
+  "features": {
+    "darkMode": true,
+    "animations": true,
+    "analytics": false,
+    "blog": true,
+    "projects": true,
+    "contact": true,
+    "resume": true
+  },
+  "content": {
+    "hero": {
+      "title": "Building Digital Experiences",
+      "subtitle": "I'm a full-stack developer passionate about creating modern web applications with clean code, beautiful design, and exceptional user experiences.",
+      "cta": {
+        "primary": "View My Work",
+        "secondary": "Get In Touch"
+      }
+    },
+    "about": {
+      "title": "About Me",
+      "subtitle": "Get to know the person behind the code"
+    },
+    "projects": {
+      "title": "My Projects",
+      "subtitle": "A collection of projects I've worked on, from web applications to mobile apps and everything in between."
+    },
+    "blog": {
+      "title": "Blog",
+      "subtitle": "Thoughts on web development, technology, design, and the latest trends in software engineering."
+    },
+    "contact": {
+      "title": "Get In Touch",
+      "subtitle": "I'd love to hear from you. Send me a message and I'll respond as soon as possible."
+    }
+  },
+  "navigation": [
+    { "name": "Home", "href": "/" },
+    { "name": "About", "href": "/about" },
+    { "name": "Projects", "href": "/projects" },
+    { "name": "Blog", "href": "/blog" },
+    { "name": "Contact", "href": "/contact" }
+  ]
+} 
