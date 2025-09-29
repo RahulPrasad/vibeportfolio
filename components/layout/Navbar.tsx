@@ -5,10 +5,9 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { motion } from 'framer-motion'
 import { Menu, X, Moon, Sun } from 'lucide-react'
-import { useTheme } from 'next-themes'
-
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
+import { useTheme } from '@/lib/hooks/use-theme'
 
 const navigation = [
   { name: 'Home', href: '/' },
@@ -21,17 +20,17 @@ const navigation = [
 export const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false)
   const pathname = usePathname()
-  const { theme, setTheme } = useTheme()
+  const { toggleTheme, isDark } = useTheme()
 
   const toggleMenu = () => setIsOpen(!isOpen)
 
   return (
-    <nav className="sticky top-0 z-50 w-full border-b border-gray-200 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 dark:border-gray-700 dark:bg-gray-900/95 dark:supports-[backdrop-filter]:bg-gray-900/60">
+    <nav className="sticky top-0 z-50 w-full border-b navbar-bg backdrop-blur-md supports-[backdrop-filter]:backdrop-blur-md">
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-            <span className="text-2xl font-bold text-blue-600 dark:text-blue-400">
+            <span className="text-2xl font-bold text-primary">
               VibePortfolio
             </span>
           </Link>
@@ -70,7 +69,8 @@ export const Navbar: React.FC = () => {
             <Button
               variant="ghost"
               size="icon"
-              onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+              onClick={toggleTheme}
+              aria-label="Toggle theme"
               className="hidden md:flex"
             >
               <Sun className="h-4 w-4 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
@@ -96,7 +96,7 @@ export const Navbar: React.FC = () => {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="border-t md:hidden"
+            className="border-t border-border md:hidden"
           >
             <div className="space-y-1 px-2 pb-3 pt-2">
               {navigation.map((item) => (
@@ -118,7 +118,7 @@ export const Navbar: React.FC = () => {
                 <Button
                   variant="ghost"
                   size="sm"
-                  onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+                  onClick={toggleTheme}
                   className="w-full justify-start"
                 >
                   <Sun className="mr-2 h-4 w-4 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />

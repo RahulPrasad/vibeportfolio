@@ -17,18 +17,18 @@ export default async function HomePage() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-indigo-50 py-20 sm:py-32 dark:from-gray-900 dark:via-gray-900 dark:to-gray-800">
+      <section className="relative overflow-hidden bg-hero py-20 sm:py-32">
         <div className="container mx-auto px-4">
           <div className="mx-auto max-w-4xl text-center">
             <AnimatedSection viewport={false} className="space-y-6">
-              <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl dark:text-white">
+              <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-6xl">
                 Building Digital
                 <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
                   {' '}Experiences
                 </span>
               </h1>
               
-              <p className="mx-auto max-w-2xl text-xl text-gray-600 dark:text-gray-300">
+              <p className="mx-auto max-w-2xl text-xl text-muted-foreground">
                 I&apos;m a full-stack developer passionate about creating modern web applications
                 with clean code, beautiful design, and exceptional user experiences.
               </p>
@@ -36,14 +36,14 @@ export default async function HomePage() {
               <div className="flex flex-col gap-4 sm:flex-row sm:justify-center">
                 <Link 
                   href="/projects"
-                  className="inline-flex items-center justify-center rounded-lg bg-blue-600 px-8 py-4 text-lg font-semibold text-white shadow-lg hover:bg-blue-700 transition-colors"
+                  className="inline-flex items-center justify-center rounded-lg bg-primary px-8 py-4 text-lg font-semibold text-primary-foreground shadow-lg hover:bg-primary/90 transition-colors"
                 >
                   View My Work
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
                 <Link 
                   href="/contact"
-                  className="inline-flex items-center justify-center rounded-lg border-2 border-gray-300 bg-white px-8 py-4 text-lg font-semibold text-gray-900 hover:bg-gray-50 transition-colors dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700"
+                  className="inline-flex items-center justify-center rounded-lg border-2 border-input bg-background px-8 py-4 text-lg font-semibold text-foreground hover:bg-accent hover:text-accent-foreground transition-colors"
                 >
                   Get In Touch
                 </Link>
@@ -70,13 +70,13 @@ export default async function HomePage() {
 
       {/* Featured Projects Section */}
       {featuredProjects.length > 0 && (
-        <section className="py-20 bg-white dark:bg-gray-900">
+        <section className="py-20 bg-section">
           <div className="container mx-auto px-4">
             <AnimatedSection className="mx-auto max-w-4xl text-center">
-              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl dark:text-white">
+              <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
                 Featured Projects
               </h2>
-              <p className="mt-4 text-lg text-gray-600 dark:text-gray-300">
+              <p className="mt-4 text-lg text-muted-foreground">
                 A showcase of my recent work and side projects
               </p>
             </AnimatedSection>
@@ -101,7 +101,7 @@ export default async function HomePage() {
 
       {/* Featured Blog Posts Section */}
       {featuredPosts.length > 0 && (
-        <section className="bg-muted/30 py-20">
+        <section className="py-20 bg-section-alt">
           <div className="container mx-auto px-4">
             <AnimatedSection className="mx-auto max-w-4xl text-center">
               <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
@@ -131,7 +131,7 @@ export default async function HomePage() {
       )}
 
       {/* CTA Section */}
-      <section className="py-20">
+      <section className="py-20 bg-section">
         <div className="container mx-auto px-4">
           <AnimatedSection className="mx-auto max-w-4xl text-center">
             <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">

@@ -20,7 +20,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, priority = fa
 
   return (
     <div className="group transition-transform duration-300 hover:-translate-y-2">
-      <div className="h-full overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-md transition-shadow duration-300 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800">
+      <div className="h-full overflow-hidden rounded-2xl border bg-card text-card-foreground shadow-md transition-shadow duration-300 hover:shadow-lg">
         {/* Project Image */}
         <div className="relative aspect-video overflow-hidden">
           <Image
@@ -49,80 +49,89 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, priority = fa
           )}
         </div>
 
-        <div className="p-6 pb-4">
-          <div className="flex items-start justify-between">
-            <div>
-              <h3 className="text-xl font-semibold leading-tight text-gray-900 group-hover:text-blue-600 transition-colors dark:text-white dark:group-hover:text-blue-400">
-                {project.title}
-              </h3>
-              <div className="mt-2 flex items-center gap-4 text-sm text-gray-600 dark:text-gray-400">
-                <div className="flex items-center gap-1">
-                  <Calendar className="h-4 w-4" />
-                  {formatDate(project.date)}
-                </div>
-                <div className="flex items-center gap-1">
-                  <Tag className="h-4 w-4" />
-                  {project.category}
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+        {/* Project Content */}
+        <div className="p-6">
+          {/* Project Title */}
+          <h3 className="mb-2 text-xl font-semibold text-card-foreground group-hover:text-primary transition-colors">
+            {project.title}
+          </h3>
 
-        <div className="px-6 pb-6">
-          <p className="text-gray-600 line-clamp-3 dark:text-gray-400">
+          {/* Project Description */}
+          <p className="mb-4 text-sm text-muted-foreground line-clamp-3">
             {project.description}
           </p>
 
-          {/* Technologies */}
-          <div className="mt-4 flex flex-wrap gap-2">
-            {project.technologies.map((tech) => (
-              <span
-                key={tech}
-                className="inline-flex items-center rounded-md bg-gray-100 px-2 py-1 text-xs font-medium text-gray-900 dark:bg-gray-700 dark:text-gray-200"
-              >
-                {tech}
-              </span>
-            ))}
-          </div>
-        </div>
-
-        <div className="flex items-center justify-between px-6 pt-0 pb-6">
-          <div className="flex gap-2">
-            {project.githubUrl && (
-              <Link
-                href={project.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`View ${project.title} source code on GitHub`}
-                className="inline-flex items-center gap-2 rounded-md border border-gray-300 bg-white px-3 py-2 text-sm font-medium text-gray-900 hover:bg-gray-50 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700"
-              >
-                <Github className="h-4 w-4" />
-                Code
-              </Link>
-            )}
-            {project.liveUrl && (
-              <Link
-                href={project.liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`View ${project.title} live demo`}
-                className="inline-flex items-center gap-2 rounded-md border border-gray-300 bg-white px-3 py-2 text-sm font-medium text-gray-900 hover:bg-gray-50 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700"
-              >
-                <ExternalLink className="h-4 w-4" />
-                Demo
-              </Link>
-            )}
-          </div>
-
-          <Link 
-            href={`/projects/${project.id}`}
-            className="text-sm font-medium text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300"
-          >
-            Learn More →
-          </Link>
-        </div>
+          {/* Project Meta */}
+          <div className="mb-4 flex flex-wrap items-center gap-4 text-xs text-muted-foreground">
+            <div className="flex items-center gap-1">
+              <Calendar className="h-3 w-3" />
+              <span>{formatDate(project.date)}</span>
+            </div>
+            {project.category && (
+              <div className="flex items-center gap-1">
+                <Tag className="h-3 w-3" />
+                <span>{project.category}</span>
               </div>
+            )}
+          </div>
+
+          {/* Technologies */}
+          {project.technologies && project.technologies.length > 0 && (
+            <div className="mb-4">
+              <div className="flex flex-wrap gap-2">
+                {project.technologies.slice(0, 3).map((tech) => (
+                  <span
+                    key={tech}
+                    className="inline-flex items-center rounded-md bg-muted px-2 py-1 text-xs font-medium text-muted-foreground"
+                  >
+                    {tech}
+                  </span>
+                ))}
+                {project.technologies.length > 3 && (
+                  <span className="inline-flex items-center rounded-md bg-muted px-2 py-1 text-xs font-medium text-muted-foreground">
+                    +{project.technologies.length - 3} more
+                  </span>
+                )}
+              </div>
+            </div>
+          )}
+
+          {/* Project Links */}
+          <div className="flex items-center justify-between">
+            <Link
+              href={`/projects/${project.id}`}
+              className="text-sm font-medium text-primary hover:text-primary/80 transition-colors"
+            >
+              View Details →
+            </Link>
+            
+            <div className="flex items-center gap-2">
+              {project.githubUrl && (
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-full p-2 text-muted-foreground hover:bg-accent hover:text-accent-foreground transition-colors"
+                  aria-label="View on GitHub"
+                >
+                  <Github className="h-4 w-4" />
+                </a>
+              )}
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-full p-2 text-muted-foreground hover:bg-accent hover:text-accent-foreground transition-colors"
+                  aria-label="View live demo"
+                >
+                  <ExternalLink className="h-4 w-4" />
+                </a>
+              )}
+            </div>
+          </div>
+        </div>
       </div>
-    )
-  } 
+    </div>
+  )
+} 
